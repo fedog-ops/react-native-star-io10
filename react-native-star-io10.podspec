@@ -36,7 +36,7 @@ Pod::Spec.new do |s|
     ]
 
     s.pod_target_xcconfig  = {
-      "HEADER_SEARCH_PATHS" => header_search_path.join(" "),
+#       "HEADER_SEARCH_PATHS" => header_search_path.join(" "),
       "EXCLUDED_SOURCE_FILE_NAMES" => exclude_source_file_name.join(" ")
     }
   end
