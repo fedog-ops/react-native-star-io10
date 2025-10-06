@@ -8,7 +8,7 @@ import { version } from '../package.json'
 
 export class StarIO10Logger extends NativeObject {
     private static _instance : StarIO10Logger;
-    private _sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+    private _sleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
     private constructor() {
         super();
